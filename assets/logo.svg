@@ -1,0 +1,18 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background bubble -->
+  <g transform="translate(0, 0) scale(0.4)">
+    <path d="M40 0C17.9086 0 0 15.67 0 35C0 54.33 17.9086 70 40 70H55L75 85V70H80C102.091 70 120 54.33 120 35C120 15.67 102.091 0 80 0H40Z" fill="#E6F0FF"/>
+    <!-- Chart line -->
+    <path d="M30 45L50 25L65 40L90 15" stroke="#0057B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M90 15V28M90 15H77" stroke="#0057B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Text -->
+  <g transform="translate(55, 12)">
+    <text x="0" y="20" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#333333">
+      <tspan fill="#0057B8">FIN</tspan>NEWS
+    </text>
+    <text x="2" y="32" font-family="Arial, sans-serif" font-size="8" fill="#666666">LATEST UPDATES</text>
+  </g>
+</svg>
+
